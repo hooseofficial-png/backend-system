@@ -11,7 +11,7 @@
 | Webhook เข้า | รับเหตุการณ์และกันข้อมูลซ้ำ | QUARK `app/api/hook/[token]`, `server/src/hookkey.ts` |
 | ตรวจลายเซ็น Webhook | ยืนยันว่าผู้ส่งเป็นตัวจริง | Production `lib/line.ts`, `app/api/clickup/webhook` |
 | เชื่อมแอปภายนอก | OAuth และ MCP พร้อมเข้ารหัส token | QUARK `lib/oauth.ts`, `mcp.ts`, `seal.ts` |
-| คนอนุมัติก่อนทำ | AI เสนอ คนกดยืนยัน | QUARK `server/src/pilot.ts` |
+| คนอนุมัติก่อนทำ | AI เสนอ คนกดยืนยัน | QUARK `server/src/pilot.ts` · [เจ้าชมพู](../systems/quark-assistant.md) |
 | ตัวตั้งเวลา | งานที่ต้องเดินเองแม้ไม่มีคนเปิดเว็บ | Production `app/api/line/followups` |
 | แจ้งเตือนและรายงาน | ส่ง LINE รายคนหรือรายกลุ่ม | Production `lib/line.ts`, `line-groups.ts` |
 | บอต AI ใน LINE | คุยกับทีม ทำตามขั้นตอน ส่งต่อให้คน | Production `lib/line-agent.ts` · [blueprint](../systems/line-oa-ai-bot.md) |

@@ -29,7 +29,7 @@ Next.js 16 · TypeScript · Postgres (Neon) · Vercel · Claude API · Resend
 | Workspace และสมาชิก | สิทธิ์ ลิงก์เชิญ Party Code | `server/src/members.ts`, `space.ts` |
 | Brain | ทางหลักที่เรียก Claude พร้อมจองและคืน credits | `server/src/brain.ts` |
 | Office | สั่งงาน Agents ทีละห้อง ประชุมทีม | `server/src/office.ts`, `batch.ts` |
-| ผู้ช่วยกลาง | อ่าน Workspace แล้วเสนอการแก้ให้คนอนุมัติ | `server/src/pilot.ts` |
+| ผู้ช่วยกลาง | อ่าน Workspace แล้วเสนอการแก้ให้คนอนุมัติ | `server/src/pilot.ts` · [รายละเอียด](quark-assistant.md) |
 | ผลงาน | เก็บทุกรอบถาวร ส่งออก PDF และ PowerPoint | `server/src/outcomes.ts`, `export/` |
 | ไฟล์ | ตรวจชนิดและเข้ารหัสก่อนเก็บ | `server/src/files.ts` |
 | การเชื่อมต่อ | OAuth, MCP และ Webhook เข้า | `lib/oauth.ts`, `mcp.ts`, `connect.ts` |

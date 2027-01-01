@@ -11,6 +11,7 @@
 | QUARK | จัดการงาน ทีม และ AI Agents ใน Workspace | [systems/quark.md](systems/quark.md) | [Hoose-Agentics-Operation-Software](https://github.com/hooseofficial-png/Hoose-Agentics-Operation-Software) |
 | GHOLA | สร้าง สอน และให้แอปอื่นเรียก AI Agent | [systems/ghola.md](systems/ghola.md) | [Ghola-Training-Agents-Labs](https://github.com/hooseofficial-png/Ghola-Training-Agents-Labs) |
 | Production Platform | วางแผนกองถ่าย รับสมัครทีม และติดตามงานผ่าน LINE | [systems/production-platform.md](systems/production-platform.md) | [Hooseofficialtech](https://github.com/hooseofficial-png/Hooseofficialtech) |
+| เจ้าชมพู | ผู้ช่วย AI ใน QUARK อ่านข้อมูลและเสนอการแก้ให้คนอนุมัติ | [systems/quark-assistant.md](systems/quark-assistant.md) | อยู่ใน [Hoose-Agentics-Operation-Software](https://github.com/hooseofficial-png/Hoose-Agentics-Operation-Software) |
 | LINE OA AI Bot | ผู้ช่วย AI ใน LINE ตอบทีม ส่งไฟล์ แจ้งงาน | [systems/line-oa-ai-bot.md](systems/line-oa-ai-bot.md) | อยู่ใน [Hooseofficialtech](https://github.com/hooseofficial-png/Hooseofficialtech) |
 
 ส่วนที่ใช้ซ้ำได้จากระบบเดิม: [shared/building-blocks.md](shared/building-blocks.md)

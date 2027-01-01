@@ -45,6 +45,7 @@ flowchart LR
 
 | ต้องการ | มาจาก |
 |---|---|
+| แบบอย่างผู้ช่วย | [เจ้าชมพู](../systems/quark-assistant.md) |
 | ระบบ key | GHOLA Agent API |
 | เช็กกำหนดส่ง | Production งานตัดต่อกับ ClickUp |
 | ผู้ช่วยสนทนาและรายงาน | [LINE OA AI Bot](../systems/line-oa-ai-bot.md) |
