@@ -23,9 +23,13 @@
 | 2 | Training System · เว็บเรียนเป็น module เข้าห้องด้วยรหัส | [next/02-training-system.md](next/02-training-system.md) |
 | 3 | Location Scoring · ให้คะแนนพื้นที่สำหรับก่อสร้าง | [next/03-location-scoring.md](next/03-location-scoring.md) |
 
+## เริ่มแอปใหม่
+
+คัดลอกโครงเปล่าจาก [skeleton/](skeleton/README.md)
+
 ## กติกาของคลังนี้
 
 - เก็บเฉพาะ blueprint ส่วนโค้ดจริงอยู่ใน repo ของแต่ละระบบ
-- ไม่เก็บรหัส key หรือข้อมูลลูกค้า ใส่ได้แค่ชื่อตัวแปร
+- repo นี้เป็น public · ไม่เก็บรหัส key หรือข้อมูลลูกค้า ใส่ได้แค่ชื่อตัวแปร
 - เพิ่มระบบใหม่โดยคัดลอก [templates/blueprint.md](templates/blueprint.md)
 - ระบบใน `next/` ที่สร้างเสร็จแล้ว ให้ย้ายไป `systems/`
