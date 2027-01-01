@@ -11,16 +11,17 @@
 | QUARK | จัดการงาน ทีม และ AI Agents ใน Workspace | [systems/quark.md](systems/quark.md) | [Hoose-Agentics-Operation-Software](https://github.com/hooseofficial-png/Hoose-Agentics-Operation-Software) |
 | GHOLA | สร้าง สอน และให้แอปอื่นเรียก AI Agent | [systems/ghola.md](systems/ghola.md) | [Ghola-Training-Agents-Labs](https://github.com/hooseofficial-png/Ghola-Training-Agents-Labs) |
 | Production Platform | วางแผนกองถ่าย รับสมัครทีม และติดตามงานผ่าน LINE | [systems/production-platform.md](systems/production-platform.md) | [Hooseofficialtech](https://github.com/hooseofficial-png/Hooseofficialtech) |
+| LINE OA AI Bot | ผู้ช่วย AI ใน LINE ตอบทีม ส่งไฟล์ แจ้งงาน | [systems/line-oa-ai-bot.md](systems/line-oa-ai-bot.md) | อยู่ใน [Hooseofficialtech](https://github.com/hooseofficial-png/Hooseofficialtech) |
 
-ส่วนที่ใช้ซ้ำได้จากทั้งสามระบบ: [shared/building-blocks.md](shared/building-blocks.md)
+ส่วนที่ใช้ซ้ำได้จากระบบเดิม: [shared/building-blocks.md](shared/building-blocks.md)
 
 ## ระบบที่จะสร้างต่อ
 
 | ลำดับ | ระบบ | โครง |
 |---|---|---|
-| 1 | Agentic Smart Keys · เช็กงานและรายงานอัตโนมัติ | [next/01-agentic-smart-keys.md](next/01-agentic-smart-keys.md) |
-| 2 | Training System · สอนและฝึกทีมงานภายใน | [next/02-training-system.md](next/02-training-system.md) |
-| 3 | Location Assessment · ประเมินสถานที่และ Traffic | [next/03-location-assessment.md](next/03-location-assessment.md) |
+| 1 | Agentic Smart Key · ผู้ช่วย AI ในเครื่องทีมงาน WFH | [next/01-agentic-smart-keys.md](next/01-agentic-smart-keys.md) |
+| 2 | Training System · เว็บเรียนเป็น module เข้าห้องด้วยรหัส | [next/02-training-system.md](next/02-training-system.md) |
+| 3 | Location Scoring · ให้คะแนนพื้นที่สำหรับก่อสร้าง | [next/03-location-scoring.md](next/03-location-scoring.md) |
 
 ## กติกาของคลังนี้
 

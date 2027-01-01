@@ -14,6 +14,8 @@
 | คนอนุมัติก่อนทำ | AI เสนอ คนกดยืนยัน | QUARK `server/src/pilot.ts` |
 | ตัวตั้งเวลา | งานที่ต้องเดินเองแม้ไม่มีคนเปิดเว็บ | Production `app/api/line/followups` |
 | แจ้งเตือนและรายงาน | ส่ง LINE รายคนหรือรายกลุ่ม | Production `lib/line.ts`, `line-groups.ts` |
+| บอต AI ใน LINE | คุยกับทีม ทำตามขั้นตอน ส่งต่อให้คน | Production `lib/line-agent.ts` · [blueprint](../systems/line-oa-ai-bot.md) |
+| รหัสเข้าร่วม | เข้าห้องหรือโปรเจกต์ด้วยรหัส | Production `lib/party.ts` · QUARK `app/api/party/join` |
 | สอบและให้คะแนน | ออกข้อสอบ ตรวจ เก็บผล | GHOLA `server/src/train.ts` |
 | อ่านเว็บอย่างปลอดภัย | ดึงหน้าเว็บสาธารณะ กันที่อยู่ภายใน | QUARK `lib/fetchsafe.ts` |
 | ส่งออกไฟล์ | PDF และ PowerPoint | QUARK `server/src/export/` |
